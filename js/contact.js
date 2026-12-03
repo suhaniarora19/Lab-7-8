@@ -5,3 +5,5 @@
 // - Clear errors as the visitor corrects a field (input event).
 // - When valid: show "Thanks, <first name>! ..." in #confirmBox using
 //   textContent, remove d-none, and reset the form. No alert().
+
+
