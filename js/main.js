@@ -90,10 +90,3 @@ savedIds.splice(savedIds.indexOf(id), 1);
 }
 savedCount.textContent = savedIds.length;
 });
-
-// PART D: FILTER AND SEARCH
-// - Two state variables: activeCategory and query.
-// - One update() function: filter the items, draw them, update #count.
-// - Category buttons (.filter-btn) set activeCategory, move is-active and aria-pressed.
-// - #searchBox (input event) sets query. Ignore capital letters.
-// - #count shows "Showing 3 of 8 items". If nothing matches, show a message.
