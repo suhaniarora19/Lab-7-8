@@ -3,6 +3,15 @@
 // Each object has: id, title, category, price (a number).
 // Use the categories exactly as written on the buttons: Drinks, Snacks, Meals.
 // At least one item must have a price of 0.
+
 const items = [
-  // { id: 1, title: "...", category: "Drinks", price: 3 },
+  { id: 1, title: "Water", category: "Drinks", price: 0 },
+  { id: 2, title: "Iced Latte", category: "Drinks", price: 4 },
+  { id: 3, title: "Mocha", category: "Drinks", price: 6 },
+  { id: 4, title: "Banana Bread", category: "Snacks", price: 3 },
+  { id: 5, title: "Bagel", category: "Snacks", price: 5 },
+  { id: 6, title: "Cookie", category: "Snacks", price: 2 },
+  { id: 7, title: "Grilled Cheese", category: "Meals", price: 7 },
+  { id: 8, title: "Pasta Bowl", category: "Meals", price: 9 }
 ];
+
