@@ -44,7 +44,7 @@ themeBtn.setAttribute("aria-pressed", goDark);
 // - Save buttons toggle is-saved, the text Save / Saved and aria-pressed.
 //   #savedCount always shows how many items are saved.
 
-
+// Return a price label string based on price.
 function priceLabel(price) {
 if (price === 0) {
 return "Free";
@@ -54,6 +54,8 @@ return "Under $5";
 return "$" + price;
 }
 
+
+// Return HTML markup for one menu item card.
 function cardHTML(t) {
 return `
 <div class="col-12 md:col-6 lg:col-4">
